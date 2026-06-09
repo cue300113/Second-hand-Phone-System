@@ -1,4 +1,4 @@
-﻿package com.example.recycle.model;
+package com.example.recycle.model;
 
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;

@@ -1,4 +1,4 @@
-﻿package com.example.recycle;
+package com.example.recycle;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

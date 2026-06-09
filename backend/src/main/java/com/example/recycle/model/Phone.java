@@ -1,4 +1,4 @@
-﻿package com.example.recycle.model;
+package com.example.recycle.model;
 
 public record Phone(
         Long id,

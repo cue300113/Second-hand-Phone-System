@@ -1,4 +1,4 @@
-﻿package com.example.recycle.service;
+package com.example.recycle.service;
 
 import com.example.recycle.model.EvaluationRequest;
 import com.example.recycle.model.EvaluationResult;

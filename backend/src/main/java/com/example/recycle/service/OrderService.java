@@ -1,4 +1,4 @@
-﻿package com.example.recycle.service;
+package com.example.recycle.service;
 
 import com.example.recycle.model.CreateOrderRequest;
 import com.example.recycle.model.EvaluationRequest;
@@ -41,6 +41,8 @@ public class OrderService {
                 request.sellerName(),
                 request.contact(),
                 request.address(),
+                request.latitude(),
+                request.longitude(),
                 estimatedPrice,
                 "待确认",
                 LocalDateTime.now()

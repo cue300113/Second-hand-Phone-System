@@ -1,4 +1,4 @@
-﻿package com.example.recycle.config;
+package com.example.recycle.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
